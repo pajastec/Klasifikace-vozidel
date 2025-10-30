@@ -1,0 +1,940 @@
+{
+  "ucids": [
+    {
+      "ucid": 0,
+      "name": "Nerozpoznáno",
+      "userClasses": {
+        "eur13": "13",
+        "rsd8": "1"
+      },
+      "axlesPerVehicle": [],
+      "translationKey": "ucid-unknown",
+      "order": 0
+    },
+    {
+      "ucid": 1,
+      "name": "Osobní automobil",
+      "userClasses": {
+        "asd": "1",
+        "eur13": "1",
+        "rsd8": "2"
+      },
+      "axlesPerVehicle": [
+        2
+      ],
+      "translationKey": "ucid-passenger-car-2",
+      "order": 2
+    },
+    {
+      "ucid": 2,
+      "name": "Dodávka",
+      "userClasses": {
+        "eur13": "1",
+        "rsd8": "4"
+      },
+      "axlesPerVehicle": [
+        2
+      ],
+      "translationKey": "ucid-van-2",
+      "order": 4
+    },
+    {
+      "ucid": 3,
+      "name": "Osobní automobil s vozíkem (2+1 nápravy)",
+      "userClasses": {
+        "eur13": "1",
+        "rsd8": "3"
+      },
+      "axlesPerVehicle": [
+        2,
+        1
+      ],
+      "translationKey": "ucid-passenger-car-21",
+      "order": 3
+    },
+    {
+      "ucid": 5,
+      "name": "Nákladní automobil (2 nápravy)",
+      "userClasses": {
+        "eur13": "2",
+        "rsd8": "5"
+      },
+      "axlesPerVehicle": [
+        2
+      ],
+      "translationKey": "ucid-lorry-2",
+      "order": 11
+    },
+    {
+      "ucid": 6,
+      "name": "Nákladní automobil (3 nápravy)",
+      "userClasses": {
+        "eur13": "3",
+        "rsd8": "5"
+      },
+      "axlesPerVehicle": [
+        3
+      ],
+      "translationKey": "ucid-lorry-3",
+      "order": 12
+    },
+    {
+      "ucid": 9,
+      "name": "Nákladní automobil (4 nápravy)",
+      "userClasses": {
+        "eur13": "4",
+        "rsd8": "5"
+      },
+      "axlesPerVehicle": [
+        4
+      ],
+      "translationKey": "ucid-lorry-4",
+      "order": 15
+    },
+    {
+      "ucid": 10,
+      "name": "Nákladní automobil s přívěsem (2+1 nápravy)",
+      "userClasses": {
+        "eur13": "5",
+        "rsd8": "6"
+      },
+      "axlesPerVehicle": [
+        2,
+        1
+      ],
+      "translationKey": "ucid-lorry-21",
+      "order": 17
+    },
+    {
+      "ucid": 11,
+      "name": "Nákladní automobil s přívěsem (2+2 nápravy)",
+      "userClasses": {
+        "eur13": "5",
+        "rsd8": "6"
+      },
+      "axlesPerVehicle": [
+        2,
+        2
+      ],
+      "translationKey": "ucid-lorry-22",
+      "order": 18
+    },
+    {
+      "ucid": 13,
+      "name": "Nákladní automobil s přívěsem (2+3 nápravy)",
+      "userClasses": {
+        "eur13": "5",
+        "rsd8": "6"
+      },
+      "axlesPerVehicle": [
+        2,
+        3
+      ],
+      "translationKey": "ucid-lorry-23",
+      "order": 20
+    },
+    {
+      "ucid": 18,
+      "name": "Nákladní automobil s přívěsem (3+2 nápravy)",
+      "userClasses": {
+        "eur13": "6",
+        "rsd8": "6"
+      },
+      "axlesPerVehicle": [
+        3,
+        2
+      ],
+      "translationKey": "ucid-lorry-32",
+      "order": 22
+    },
+    {
+      "ucid": 19,
+      "name": "Nákladní automobil s přívěsem (3+2 nápravy)",
+      "userClasses": {
+        "eur13": "6",
+        "rsd8": "6"
+      },
+      "axlesPerVehicle": [
+        3,
+        2
+      ],
+      "translationKey": "ucid-lorry-32",
+      "order": 23
+    },
+    {
+      "ucid": 20,
+      "name": "Nákladní automobil s přívěsem (3+3 nápravy)",
+      "userClasses": {
+        "eur13": "6",
+        "rsd8": "6"
+      },
+      "axlesPerVehicle": [
+        3,
+        3
+      ],
+      "translationKey": "ucid-lorry-33",
+      "order": 25
+    },
+    {
+      "ucid": 21,
+      "name": "Nákladní automobil s návěsem (2+1 nápravy)",
+      "userClasses": {
+        "eur13": "7",
+        "rsd8": "7"
+      },
+      "axlesPerVehicle": [
+        2,
+        1
+      ],
+      "translationKey": "ucid-truck-21",
+      "order": 35
+    },
+    {
+      "ucid": 22,
+      "name": "Nákladní automobil s návěsem (2+2 nápravy)",
+      "userClasses": {
+        "eur13": "8",
+        "rsd8": "7"
+      },
+      "axlesPerVehicle": [
+        2,
+        2
+      ],
+      "translationKey": "ucid-truck-22",
+      "order": 36
+    },
+    {
+      "ucid": 23,
+      "name": "Nákladní automobil s návěsem (2+3 nápravy)",
+      "userClasses": {
+        "eur13": "9",
+        "rsd8": "7"
+      },
+      "axlesPerVehicle": [
+        2,
+        3
+      ],
+      "translationKey": "ucid-truck-23",
+      "order": 38
+    },
+    {
+      "ucid": 24,
+      "name": "Nákladní automobil s návěsem (3+1 nápravy)",
+      "userClasses": {
+        "eur13": "10",
+        "rsd8": "7"
+      },
+      "axlesPerVehicle": [
+        3,
+        1
+      ],
+      "translationKey": "ucid-truck-31",
+      "order": 42
+    },
+    {
+      "ucid": 25,
+      "name": "Nákladní automobil s návěsem (3+2 nápravy)",
+      "userClasses": {
+        "eur13": "10",
+        "rsd8": "7"
+      },
+      "axlesPerVehicle": [
+        3,
+        2
+      ],
+      "translationKey": "ucid-truck-32",
+      "order": 43
+    },
+    {
+      "ucid": 26,
+      "name": "Nákladní automobil s návěsem (3+3 nápravy)",
+      "userClasses": {
+        "eur13": "11",
+        "rsd8": "7"
+      },
+      "axlesPerVehicle": [
+        3,
+        3
+      ],
+      "translationKey": "ucid-truck-33",
+      "order": 44
+    },
+    {
+      "ucid": 27,
+      "name": "Autobus (2 nápravy)",
+      "userClasses": {
+        "eur13": "12",
+        "rsd8": "8"
+      },
+      "axlesPerVehicle": [
+        2
+      ],
+      "translationKey": "ucid-bus-2",
+      "order": 51
+    },
+    {
+      "ucid": 28,
+      "name": "Autobus (3 nápravy)",
+      "userClasses": {
+        "eur13": "12",
+        "rsd8": "8"
+      },
+      "axlesPerVehicle": [
+        3
+      ],
+      "translationKey": "ucid-bus-3",
+      "order": 52
+    },
+    {
+      "ucid": 29,
+      "name": "Nákladní automobil s návěsem (3+4 nápravy)",
+      "userClasses": {
+        "eur13": "13",
+        "rsd8": "7"
+      },
+      "axlesPerVehicle": [
+        3,
+        4
+      ],
+      "translationKey": "ucid-truck-34",
+      "order": 57
+    },
+    {
+      "ucid": 30,
+      "name": "Motocykl",
+      "userClasses": {
+        "eur13": "13",
+        "rsd8": "1"
+      },
+      "axlesPerVehicle": [
+        2
+      ],
+      "translationKey": "ucid-bike-2",
+      "order": 1
+    },
+    {
+      "ucid": 31,
+      "name": "Dodávka (3 nápravy)",
+      "userClasses": {
+        "eur13": "1",
+        "rsd8": "4"
+      },
+      "axlesPerVehicle": [
+        3
+      ],
+      "translationKey": "ucid-van-3",
+      "order": 5
+    },
+    {
+      "ucid": 32,
+      "name": "Nákladní vozidlo (3 nápravy)",
+      "userClasses": {
+        "eur13": "3",
+        "rsd8": "5"
+      },
+      "axlesPerVehicle": [
+        3
+      ],
+      "translationKey": "ucid-lorry-3",
+      "order": 13
+    },
+    {
+      "ucid": 34,
+      "name": "Dodávka s vozíkem (2+1 nápravy)",
+      "userClasses": {
+        "eur13": "1",
+        "rsd8": "4"
+      },
+      "axlesPerVehicle": [
+        2,
+        1
+      ],
+      "translationKey": "ucid-van-21",
+      "order": 6
+    },
+    {
+      "ucid": 35,
+      "name": "Dodávka s vozíkem (2+2 nápravy)",
+      "userClasses": {
+        "eur13": "1",
+        "rsd8": "4"
+      },
+      "axlesPerVehicle": [
+        2,
+        2
+      ],
+      "translationKey": "ucid-van-22",
+      "order": 8
+    },
+    {
+      "ucid": 36,
+      "name": "Kloubový autobus (3 nápravy)",
+      "userClasses": {
+        "eur13": "12",
+        "rsd8": "8"
+      },
+      "axlesPerVehicle": [
+        3
+      ],
+      "translationKey": "ucid-articulated-bus",
+      "order": 55
+    },
+    {
+      "ucid": 38,
+      "name": "Nákladní automobil s přívěsem (4+2 nápravy)",
+      "userClasses": {
+        "eur13": "6",
+        "rsd8": "6"
+      },
+      "axlesPerVehicle": [
+        4,
+        2
+      ],
+      "translationKey": "ucid-lorry-42",
+      "order": 31
+    },
+    {
+      "ucid": 39,
+      "name": "Nákladní automobil s přívěsem (4+2 nápravy)",
+      "userClasses": {
+        "eur13": "6",
+        "rsd8": "6"
+      },
+      "axlesPerVehicle": [
+        4,
+        2
+      ],
+      "translationKey": "ucid-lorry-42",
+      "order": 30
+    },
+    {
+      "ucid": 40,
+      "name": "Nákladní automobil s návěsem (2+2 nápravy)",
+      "userClasses": {
+        "eur13": "8",
+        "rsd8": "7"
+      },
+      "axlesPerVehicle": [
+        2,
+        2
+      ],
+      "translationKey": "ucid-truck-22",
+      "order": 37
+    },
+    {
+      "ucid": 41,
+      "name": "Nákladní automobil s přívěsem (2+2 nápravy)",
+      "userClasses": {
+        "eur13": "5",
+        "rsd8": "6"
+      },
+      "axlesPerVehicle": [
+        2,
+        2
+      ],
+      "translationKey": "ucid-lorry-22",
+      "order": 19
+    },
+    {
+      "ucid": 42,
+      "name": "Nákladní automobil s přívěsem (3+1 nápravy)",
+      "userClasses": {
+        "eur13": "6",
+        "rsd8": "6"
+      },
+      "axlesPerVehicle": [
+        3,
+        1
+      ],
+      "translationKey": "ucid-lorry-31",
+      "order": 21
+    },
+    {
+      "ucid": 43,
+      "name": "Nákladní automobil (4 nápravy)",
+      "userClasses": {
+        "eur13": "4",
+        "rsd8": "5"
+      },
+      "axlesPerVehicle": [
+        4
+      ],
+      "translationKey": "ucid-lorry-4",
+      "order": 14
+    },
+    {
+      "ucid": 44,
+      "name": "Autobus s přívěsem (3+1 nápravy)",
+      "userClasses": {
+        "eur13": "12",
+        "rsd8": "8"
+      },
+      "axlesPerVehicle": [
+        3,
+        1
+      ],
+      "translationKey": "ucid-bus-31",
+      "order": 53
+    },
+    {
+      "ucid": 50,
+      "name": "Nákladní automobil s návěsem (2+3 nápravy)",
+      "userClasses": {
+        "eur13": "9",
+        "rsd8": "7"
+      },
+      "axlesPerVehicle": [
+        2,
+        3
+      ],
+      "translationKey": "ucid-truck-23",
+      "order": 39
+    },
+    {
+      "ucid": 51,
+      "name": "Dodávka s přívěsem (2+3 nápravy)",
+      "userClasses": {
+        "eur13": "1",
+        "rsd8": "4"
+      },
+      "axlesPerVehicle": [
+        2,
+        3
+      ],
+      "translationKey": "ucid-van-23",
+      "order": 10
+    },
+    {
+      "ucid": 52,
+      "name": "Nákladní automobil s návěsem (2+3 nápravy)",
+      "userClasses": {
+        "eur13": "9",
+        "rsd8": "7"
+      },
+      "axlesPerVehicle": [
+        2,
+        3
+      ],
+      "translationKey": "ucid-truck-23",
+      "order": 40
+    },
+    {
+      "ucid": 53,
+      "name": "Nákladní automobil s návěsem (2+3 nápravy)",
+      "userClasses": {
+        "eur13": "9",
+        "rsd8": "7"
+      },
+      "axlesPerVehicle": [
+        2,
+        3
+      ],
+      "translationKey": "ucid-truck-23",
+      "order": 41
+    },
+    {
+      "ucid": 54,
+      "name": "Nákladní automobil s návěsem a přívěsem (2+2+1 nápravy)",
+      "userClasses": {
+        "eur13": "13",
+        "rsd8": "7"
+      },
+      "axlesPerVehicle": [
+        2,
+        2,
+        1
+      ],
+      "translationKey": "ucid-truck-221",
+      "order": 47
+    },
+    {
+      "ucid": 55,
+      "name": "Dodávka s přívěsem (2+3 nápravy)",
+      "userClasses": {
+        "eur13": "1",
+        "rsd8": "4"
+      },
+      "axlesPerVehicle": [
+        2,
+        3
+      ],
+      "translationKey": "ucid-van-23",
+      "order": 7
+    },
+    {
+      "ucid": 56,
+      "name": "Dodávka s přívěsem (3+2 nápravy)",
+      "userClasses": {
+        "eur13": "1",
+        "rsd8": "4"
+      },
+      "axlesPerVehicle": [
+        3,
+        2
+      ],
+      "translationKey": "ucid-van-32",
+      "order": 9
+    },
+    {
+      "ucid": 57,
+      "name": "Autobus s přívěsem (3+2 nápravy)",
+      "userClasses": {
+        "eur13": "12",
+        "rsd8": "8"
+      },
+      "axlesPerVehicle": [
+        3,
+        2
+      ],
+      "translationKey": "ucid-bus-32",
+      "order": 54
+    },
+    {
+      "ucid": 60,
+      "name": "Nákladní automobil s návěsem (2+4 nápravy)",
+      "userClasses": {
+        "eur13": "13",
+        "rsd8": "7"
+      },
+      "axlesPerVehicle": [
+        2,
+        4
+      ],
+      "translationKey": "ucid-truck-24",
+      "order": 56
+    },
+    {
+      "ucid": 61,
+      "name": "Nákladní automobil s přívěsem (4+2 nápravy)",
+      "userClasses": {
+        "eur13": "6",
+        "rsd8": "7"
+      },
+      "axlesPerVehicle": [
+        4,
+        2
+      ],
+      "translationKey": "ucid-lorry-42",
+      "order": 32
+    },
+    {
+      "ucid": 63,
+      "name": "Nákladní automobil s návěsem a přívěsem (2+2+2 nápravy)",
+      "userClasses": {
+        "eur13": "13",
+        "rsd8": "7"
+      },
+      "axlesPerVehicle": [
+        2,
+        2,
+        2
+      ],
+      "translationKey": "ucid-truck-222",
+      "order": 49
+    },
+    {
+      "ucid": 64,
+      "name": "Nákladní automobil s návěsem a přívěsem (2+2+2 nápravy)",
+      "userClasses": {
+        "eur13": "13",
+        "rsd8": "7"
+      },
+      "axlesPerVehicle": [
+        2,
+        2,
+        2
+      ],
+      "translationKey": "ucid-truck-222",
+      "order": 48
+    },
+    {
+      "ucid": 65,
+      "name": "Nákladní automobil s přívěsem (4+2 nápravy)",
+      "userClasses": {
+        "eur13": "6",
+        "rsd8": "7"
+      },
+      "axlesPerVehicle": [
+        4,
+        2
+      ],
+      "translationKey": "ucid-lorry-42",
+      "order": 29
+    },
+    {
+      "ucid": 66,
+      "name": "Nákladní automobil s návěsem (3+5 náprav)",
+      "userClasses": {
+        "eur13": "13",
+        "rsd8": "7"
+      },
+      "axlesPerVehicle": [
+        3,
+        5
+      ],
+      "translationKey": "ucid-truck-35",
+      "order": 58
+    },
+    {
+      "ucid": 67,
+      "name": "Nákladní automobil s návěsem (4+4 nápravy)",
+      "userClasses": {
+        "eur13": "13",
+        "rsd8": "7"
+      },
+      "axlesPerVehicle": [
+        4,
+        4
+      ],
+      "translationKey": "ucid-truck-44",
+      "order": 59
+    },
+    {
+      "ucid": 68,
+      "name": "Nákladní automobil s přívěsem (4+2 nápravy)",
+      "userClasses": {
+        "eur13": "6",
+        "rsd8": "6"
+      },
+      "axlesPerVehicle": [
+        4,
+        2
+      ],
+      "translationKey": "ucid-lorry-42",
+      "order": 33
+    },
+    {
+      "ucid": 70,
+      "name": "Nákladní automobil s návěsem a přívěsem (2+3+2 nápravy)",
+      "userClasses": {
+        "eur13": "13",
+        "rsd8": "7"
+      },
+      "axlesPerVehicle": [
+        2,
+        3,
+        2
+      ],
+      "translationKey": "ucid-truck-232",
+      "order": 50
+    },
+    {
+      "ucid": 71,
+      "name": "Nákladní automobil s přívěsem (4+3 nápravy)",
+      "userClasses": {
+        "eur13": "13",
+        "rsd8": "6"
+      },
+      "axlesPerVehicle": [
+        4,
+        3
+      ],
+      "translationKey": "ucid-lorry-43",
+      "order": 60
+    },
+    {
+      "ucid": 72,
+      "name": "Nákladní automobil s přívěsem (4+3 nápravy)",
+      "userClasses": {
+        "eur13": "6",
+        "rsd8": "6"
+      },
+      "axlesPerVehicle": [
+        4,
+        3
+      ],
+      "translationKey": "ucid-lorry-43",
+      "order": 34
+    },
+    {
+      "ucid": 73,
+      "name": "Speciální vozidlo (7 náprav)",
+      "userClasses": {
+        "eur13": "13",
+        "rsd8": "5"
+      },
+      "axlesPerVehicle": [
+        7
+      ],
+      "order": 67
+    },
+    {
+      "ucid": 74,
+      "name": "Silniční vlak",
+      "userClasses": {
+        "eur13": "13",
+        "rsd8": "7"
+      },
+      "axlesPerVehicle": [],
+      "translationKey": "ucid-train",
+      "order": 62
+    },
+    {
+      "ucid": 75,
+      "name": "Silniční vlak (3+n)",
+      "userClasses": {
+        "eur13": "13",
+        "rsd8": "7"
+      },
+      "axlesPerVehicle": [
+        3,
+        99
+      ],
+      "translationKey": "ucid-train-3n",
+      "order": 63
+    },
+    {
+      "ucid": 76,
+      "name": "Silniční vlak (4+n)",
+      "userClasses": {
+        "eur13": "13",
+        "rsd8": "7"
+      },
+      "axlesPerVehicle": [
+        4,
+        99
+      ],
+      "translationKey": "ucid-train-4n",
+      "order": 64
+    },
+    {
+      "ucid": 77,
+      "name": "Silniční vlak (5+n)",
+      "userClasses": {
+        "eur13": "13",
+        "rsd8": "7"
+      },
+      "axlesPerVehicle": [
+        5,
+        99
+      ],
+      "translationKey": "ucid-train-5n",
+      "order": 65
+    },
+    {
+      "ucid": 78,
+      "name": "Silniční vlak (6+n)",
+      "userClasses": {
+        "eur13": "13",
+        "rsd8": "7"
+      },
+      "axlesPerVehicle": [
+        6,
+        99
+      ],
+      "translationKey": "ucid-train-6n",
+      "order": 66
+    },
+    {
+      "ucid": 79,
+      "name": "Nákladní automobil s přívěsem (4+3 nápravy)",
+      "userClasses": {
+        "eur13": "13",
+        "rsd8": "6"
+      },
+      "axlesPerVehicle": [
+        4,
+        3
+      ],
+      "translationKey": "ucid-lorry-43",
+      "order": 61
+    },
+    {
+      "ucid": 403,
+      "name": "Nákladní automobil (4 nápravy)",
+      "userClasses": {
+        "eur13": "4",
+        "rsd8": "5"
+      },
+      "axlesPerVehicle": [
+        4
+      ],
+      "translationKey": "ucid-lorry-4",
+      "order": 16
+    },
+    {
+      "ucid": 611,
+      "name": "Nákladní automobil s přívěsem (3+3 nápravy)",
+      "userClasses": {
+        "eur13": "6",
+        "rsd8": "6"
+      },
+      "axlesPerVehicle": [
+        3,
+        3
+      ],
+      "translationKey": "ucid-lorry-33",
+      "order": 26
+    },
+    {
+      "ucid": 612,
+      "name": "Nákladní automobil s návěsem (3+3 nápravy)",
+      "userClasses": {
+        "eur13": "11",
+        "rsd8": "7"
+      },
+      "axlesPerVehicle": [
+        3,
+        3
+      ],
+      "translationKey": "ucid-truck-33",
+      "order": 45
+    },
+    {
+      "ucid": 613,
+      "name": "Nákladní automobil s návěsem (3+3 nápravy)",
+      "userClasses": {
+        "eur13": "11",
+        "rsd8": "7"
+      },
+      "axlesPerVehicle": [
+        3,
+        3
+      ],
+      "translationKey": "ucid-truck-33",
+      "order": 46
+    },
+    {
+      "ucid": 614,
+      "name": "Nákladní automobil s přívěsem (4+2 nápravy)",
+      "userClasses": {
+        "eur13": "6",
+        "rsd8": "6"
+      },
+      "axlesPerVehicle": [
+        4,
+        2
+      ],
+      "translationKey": "ucid-lorry-42",
+      "order": 28
+    },
+    {
+      "ucid": 615,
+      "name": "Nákladní automobil s přívěsem (3+3 nápravy)",
+      "userClasses": {
+        "eur13": "6",
+        "rsd8": "6"
+      },
+      "axlesPerVehicle": [
+        3,
+        3
+      ],
+      "translationKey": "ucid-lorry-33",
+      "order": 24
+    },
+    {
+      "ucid": 706,
+      "name": "Nákladní automobil s přívěsem (3+4 nápravy)",
+      "userClasses": {
+        "eur13": "0",
+        "rsd8": "6"
+      },
+      "axlesPerVehicle": [
+        3,
+        4
+      ],
+      "translationKey": "ucid-lorry-34",
+      "order": 27
+    }
+  ]
+}
